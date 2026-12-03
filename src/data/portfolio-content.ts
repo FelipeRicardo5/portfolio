@@ -25,7 +25,7 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
       role: "Full Stack Engineer",
       headline: "Building scalable, event-driven APIs and modern interfaces.",
       subheadline:
-        "I design and deliver resilient backend systems, RESTful APIs, and microservices with FastAPI/Django (Python) and NestJS/Express (Node.js) — with hands-on full stack range through React and Next.js on the frontend.",
+        "I design and deliver resilient backend systems, RESTful APIs, and microservices with FastAPI/Django (Python), NestJS/Express (Node.js), and Spring Boot (Java) — with hands-on full stack range through React and Next.js on the frontend.",
       primaryCta: "View Projects",
       secondaryCta: "Contact Me",
       stack: "Node.js | FastAPI | SpringBoot"
@@ -58,15 +58,39 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
           ],
         },
         {
-          id: "agencia-freelance",
-          company: "Primeva",
-          role: "Software Engineer",
-          start: "January 2025 - Present",
+          id: "cesar-school",
+          company: "CESAR School",
+          role: "Quality Assurance Residency",
+          start: "July 2024 - December 2024 (6 months)",
           description:
-            "I deliver client-facing digital products with fast iteration cycles and high execution quality.",
+            "Residency in Recife, Pernambuco, Brazil focused on software testing, data collection, and web automation using Selenium with Python.",
           highlights: [
-            "I architect and ship web solutions tailored to real client goals.",
-            "I communicate technical tradeoffs clearly to support better product decisions.",
+            "Developed automated software tests, data collection scripts, and online task workflows using Selenium with Python.",
+            "Automated browser actions and end-to-end validation flows across web applications.",
+          ],
+        },
+        {
+          id: "deloitte-sap-mm",
+          company: "Deloitte",
+          role: "SAP MM Residency",
+          start: "January 2025 - July 2025 (7 months)",
+          description:
+            "Focused on SAP MM (Materials Management), developing skills to optimize and automate materials management processes, aiming to increase operational efficiency, streamline purchasing and supply workflows, and generate strategic value for participating companies.",
+          highlights: [
+            "Optimized and automated materials management processes in SAP MM.",
+            "Streamlined purchasing and supply workflows to increase operational efficiency and generate strategic value.",
+          ],
+        },
+        {
+          id: "softex-pernambuco",
+          company: "Softex Pernambuco",
+          role: "Technological Training",
+          start: "June 2024 - November 2024 (6 months)",
+          description:
+            "Intensive training program focused on preparing professionals for the job market, working with ReactJS, Tailwind CSS, and TypeScript.",
+          highlights: [
+            "Built web applications with ReactJS, Tailwind CSS, and TypeScript.",
+            "My team was recognized as the best in the class at the Demoday.",
           ],
         },
       ],
@@ -96,6 +120,7 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
       categories: [
         { name: "Backend (Python)", skills: ["FastAPI", "Django", "Flask", "SQLAlchemy", "Celery", "Pydantic", "Alembic"] },
         { name: "Backend (Node.js)", skills: ["NestJS", "Express", "TypeORM", "Prisma"] },
+        { name: "Backend (Java)", skills: ["Java", "Spring Boot", "Spring Data JPA", "Spring Security", "Hibernate", "Maven", "JUnit"] },
         { name: "Frontend", skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Axios"] },
         { name: "Real-Time", skills: ["WebSockets", "Socket.io"] },
         { name: "Databases", skills: ["PostgreSQL", "SQL Server", "MySQL", "MongoDB", "Redis"] },
@@ -151,7 +176,7 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
       role: "Engenheiro Full Stack",
       headline: "Construindo APIs RESTful escaláveis, orientadas a eventos, e interfaces modernas.",
       subheadline:
-        "Projeto e entrego sistemas backend resilientes, APIs RESTful e microsserviços com FastAPI/Django (Python) e NestJS/Express (Node.js) — com atuação full stack prática também com React e Next.js no frontend.",
+        "Projeto e entrego sistemas backend resilientes, APIs RESTful e microsserviços com FastAPI/Django (Python), NestJS/Express (Node.js) e Spring Boot (Java) — com atuação full stack prática também com React e Next.js no frontend.",
       primaryCta: "Ver Projetos",
       secondaryCta: "Entrar em Contato",
       stack: "Node.js | FastAPI | SpringBoot"
@@ -184,15 +209,39 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
           ],
         },
         {
-          id: "agencia-freelance",
-          company: "Primeva",
-          role: "Engenheiro de Software",
-          start: "Janeiro 2025 - Presente",
+          id: "cesar-school",
+          company: "CESAR School",
+          role: "Residência em Quality Assurance",
+          start: "Julho 2024 - Dezembro 2024 (6 meses)",
           description:
-            "Entrego produtos digitais para clientes com ciclos rápidos de iteração e alto padrão de execução.",
+            "Residência em Recife, Pernambuco, Brasil com foco em testes de software, coleta de dados e automação de tarefas online utilizando Selenium com Python.",
           highlights: [
-            "Projeto e publico soluções web alinhadas a objetivos reais de clientes.",
-            "Comunico tradeoffs técnicos com clareza para apoiar decisões melhores de produto.",
+            "Desenvolvi testes de software, coleta de dados e automação de tarefas online usando Selenium com Python.",
+            "Controlei e automatizei ações em navegadores web para validação de fluxos.",
+          ],
+        },
+        {
+          id: "deloitte-sap-mm",
+          company: "Deloitte",
+          role: "Residência SAP MM",
+          start: "Janeiro 2025 - Julho 2025 (7 meses)",
+          description:
+            "Focado em SAP MM (Materials Management), desenvolvi competências para otimizar e automatizar processos de gestão de materiais, buscando aumentar a eficiência operacional, agilizar os processos de compras e suprimentos e gerar valor estratégico para as empresas participantes.",
+          highlights: [
+            "Otimizei e automatizei processos de gestão de materiais utilizando SAP MM.",
+            "Agilizei processos de compras e suprimentos para aumentar a eficiência operacional e gerar valor estratégico.",
+          ],
+        },
+        {
+          id: "softex-pernambuco",
+          company: "Softex Pernambuco",
+          role: "Formação Tecnológica",
+          start: "Junho 2024 - Novembro 2024 (6 meses)",
+          description:
+            "Formação intensiva com foco no desenvolvimento de profissionais para o mercado de trabalho, trabalhando com ReactJS, Tailwind CSS e TypeScript.",
+          highlights: [
+            "Desenvolvi aplicações utilizando ReactJS, Tailwind CSS e TypeScript.",
+            "Minha equipe foi reconhecida como a melhor da turma no Demoday.",
           ],
         },
       ],
@@ -222,6 +271,7 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
       categories: [
         { name: "Backend (Python)", skills: ["FastAPI", "Django", "Flask", "SQLAlchemy", "Celery", "Pydantic", "Alembic"] },
         { name: "Backend (Node.js)", skills: ["NestJS", "Express", "TypeORM", "Prisma"] },
+        { name: "Backend (Java)", skills: ["Java", "Spring Boot", "Spring Data JPA", "Spring Security", "Hibernate", "Maven", "JUnit"] },
         { name: "Frontend", skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Axios"] },
         { name: "Tempo Real", skills: ["WebSockets", "Socket.io"] },
         { name: "Bancos de Dados", skills: ["PostgreSQL", "SQL Server", "MySQL", "MongoDB", "Redis"] },

@@ -24,15 +24,23 @@ export function ProjectCard({
       <p className="mt-2.5 text-sm leading-7 text-muted-foreground">{project.summary}</p>
       <p className="mt-3 font-mono text-[11.5px] text-muted-foreground">{project.tech.join(" · ")}</p>
 
-      <div className="mt-4">
-        <Disclosure trigger={labels.breakdownLabel}>
-          <div className="mt-3.5 space-y-2.5 pb-0.5 text-sm leading-6 text-muted-foreground">
-            <p><span className="font-medium text-foreground">{labels.problemLabel}:</span> {project.problem}</p>
-            <p><span className="font-medium text-foreground">{labels.solutionLabel}:</span> {project.solution}</p>
-            <p><span className="font-medium text-foreground">{labels.impactLabel}:</span> {project.impact}</p>
-          </div>
-        </Disclosure>
-      </div>
+      {project.problem || project.solution || project.impact ? (
+        <div className="mt-4">
+          <Disclosure trigger={labels.breakdownLabel}>
+            <div className="mt-3.5 space-y-2.5 pb-0.5 text-sm leading-6 text-muted-foreground">
+              {project.problem ? (
+                <p><span className="font-medium text-foreground">{labels.problemLabel}:</span> {project.problem}</p>
+              ) : null}
+              {project.solution ? (
+                <p><span className="font-medium text-foreground">{labels.solutionLabel}:</span> {project.solution}</p>
+              ) : null}
+              {project.impact ? (
+                <p><span className="font-medium text-foreground">{labels.impactLabel}:</span> {project.impact}</p>
+              ) : null}
+            </div>
+          </Disclosure>
+        </div>
+      ) : null}
 
       <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-5 font-mono text-[11.5px]">
         {project.githubUrl ? (

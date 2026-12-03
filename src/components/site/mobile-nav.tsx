@@ -15,7 +15,6 @@ export function MobileNav({ content }: { content: PortfolioContent }) {
     { id: "projects", code: "PR", label: content.navigation.projects },
     { id: "posts", code: "AR", label: content.navigation.posts },
     { id: "skills", code: isPtBr ? "ST" : "SK", label: content.skillsByCategory.title },
-    { id: "contact", code: "CT", label: content.navigation.contact },
   ];
   const ids = items.map((item) => item.id);
   const { registerRef, handleKeyDown } = useRovingTabIndex(ids, activePanel, setActivePanel, "horizontal");

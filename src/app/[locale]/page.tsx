@@ -1,10 +1,8 @@
 ﻿import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AboutSection } from "@/components/site/about-section";
-import { AdvantageSection } from "@/components/site/advantage-section";
 import { AppShell } from "@/components/site/app-shell";
 import { BackgroundEffects } from "@/components/site/background-effects";
-import { ContactSection } from "@/components/site/contact-section";
 import { ExperiencesSection } from "@/components/site/experiences-section";
 import { HeroSection } from "@/components/site/hero-section";
 import { MobileNav } from "@/components/site/mobile-nav";
@@ -17,6 +15,7 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
 import { SkillsSection } from "@/components/site/skills-section";
 import { portfolioContent } from "@/data/portfolio-content";
+import { fetchPortfolioRepos } from "@/lib/github";
 import { isLocale } from "@/lib/i18n";
 import { locales, type Locale } from "@/types/portfolio";
 
@@ -69,6 +68,14 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
   }
 
   const content = portfolioContent[locale];
+  const dynamicProjects = await fetchPortfolioRepos(locale, content.projects.items);
+  const resolvedContent = {
+    ...content,
+    projects: {
+      ...content.projects,
+      items: dynamicProjects,
+    },
+  };
   const jsonLd = getPersonSchema(locale, content.socialLinks.github, content.socialLinks.linkedin, content.socialLinks.email);
 
   return (
@@ -81,22 +88,18 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
             <Panel id="overview" label={locale === "pt-br" ? "Visão Geral" : "Overview"}>
               <HeroSection content={content} />
               <AboutSection content={content} />
-              <AdvantageSection content={content} />
             </Panel>
             <Panel id="experience" label={content.navigation.experience}>
               <ExperiencesSection content={content} />
             </Panel>
             <Panel id="projects" label={content.navigation.projects}>
-              <ProjectsSection content={content} />
+              <ProjectsSection content={resolvedContent} />
             </Panel>
             <Panel id="posts" label={content.navigation.posts}>
               <PostsSection content={content} />
             </Panel>
             <Panel id="skills" label={content.skillsByCategory.title}>
               <SkillsSection content={content} />
-            </Panel>
-            <Panel id="contact" label={content.navigation.contact}>
-              <ContactSection locale={locale} content={content} />
             </Panel>
           </main>
         </AppShell>

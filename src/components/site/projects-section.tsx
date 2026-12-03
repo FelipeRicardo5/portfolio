@@ -1,5 +1,4 @@
 ﻿import { Reveal } from "@/components/motion/reveal";
-import { MethodTag } from "@/components/site/method-tag";
 import { ProjectCard } from "@/components/site/project-card";
 import { SectionShell } from "@/components/site/section-shell";
 import type { PortfolioContent } from "@/types/portfolio";
@@ -8,7 +7,6 @@ export function ProjectsSection({ content }: { content: PortfolioContent }) {
   return (
     <SectionShell>
       <Reveal>
-        <MethodTag method="GET" path="/projects" />
         <h2 className="text-3xl font-semibold tracking-tight text-foreground">{content.projects.title}</h2>
         <p className="mt-4 max-w-3xl text-base leading-7 text-muted-foreground">{content.projects.description}</p>
       </Reveal>

@@ -21,7 +21,7 @@ export function HeroSection({ content }: { content: PortfolioContent }) {
           <div className="flex items-center gap-2">
             <div className="group relative h-24 w-24 overflow-hidden rounded-2xl border border-border shadow-soft">
               <Image
-                src="/profileDraw.jpg"
+                src="/profile.jpg"
                 alt="Felipe Ricardo profile drawing"
                 fill
                 sizes="96px"
@@ -69,52 +69,10 @@ export function HeroSection({ content }: { content: PortfolioContent }) {
             </span>
             {content.hero.primaryCta}
           </Button>
-          <Button variant="ghost" onClick={() => setActivePanel("contact")} className="font-mono">
-            <span aria-hidden className="mr-2 text-muted-foreground">
-              {">"}
-            </span>
-            {content.hero.secondaryCta}
-          </Button>
         </div>
       </motion.div>
 
-      <motion.div
-        initial={{ opacity: 0, scale: 0.95 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.7, delay: 0.12, ease: [0.2, 0.65, 0.3, 0.9] }}
-        className="relative"
-      >
-        <p className="mb-3 font-mono text-xs text-muted-foreground">
-          <span className="text-accent">$</span> curl -s api.felipericardo.dev/v1/engineer
-        </p>
-        <div className="relative rounded-3xl border border-border bg-card/80 p-6 shadow-soft backdrop-blur-xl">
-          <div className="mb-4 flex items-center justify-between">
-            <div className="flex items-center gap-2 font-mono text-xs">
-              <span className="rounded-md bg-accent/15 px-2 py-1 font-semibold text-accent">GET</span>
-              <span className="text-foreground/90">/v1/engineer</span>
-            </div>
-            <span className="rounded-full bg-accent-green/15 px-2.5 py-1 font-mono text-[11px] font-semibold text-accent-green">
-              200 OK
-            </span>
-          </div>
-          <div className="space-y-1.5 font-mono text-xs leading-6 text-foreground/90">
-            <p>{"{"}</p>
-            <p className="pl-4">
-              <span className="text-accent">&quot;name&quot;</span>: <span className="text-accent-cyan">&quot;{content.hero.name}&quot;</span>,
-            </p>
-            <p className="pl-4">
-              <span className="text-accent">&quot;role&quot;</span>: <span className="text-accent-cyan">&quot;{content.hero.role}&quot;</span>,
-            </p>
-            <p className="pl-4">
-              <span className="text-accent">&quot;stack&quot;</span>: <span className="text-accent-cyan">&quot;{content.hero.stack}&quot;</span>,
-            </p>
-            <p className="pl-4">
-              <span className="text-accent">&quot;status&quot;</span>: <span className="text-accent-green">200</span>
-            </p>
-            <p>{"}"}</p>
-          </div>
-        </div>
-      </motion.div>
+      
     </section>
   );
 }

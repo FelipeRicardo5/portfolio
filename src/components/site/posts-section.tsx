@@ -1,6 +1,5 @@
 import { ExternalLink } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
-import { MethodTag } from "@/components/site/method-tag";
 import { PostCard } from "@/components/site/post-card";
 import { SectionShell } from "@/components/site/section-shell";
 import type { PortfolioContent } from "@/types/portfolio";
@@ -9,7 +8,6 @@ export function PostsSection({ content }: { content: PortfolioContent }) {
   return (
     <SectionShell>
       <Reveal>
-        <MethodTag method="GET" path="/posts" />
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground">{content.posts.title}</h2>
