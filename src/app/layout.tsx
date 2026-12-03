@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://felipericardo.dev"),
   title: "Felipe Ricardo | Full Stack Engineer",
   description: "Premium developer portfolio built with Next.js, TypeScript, and Tailwind CSS.",
+  icons: {
+    icon: "/profile.png",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
