@@ -12,7 +12,7 @@ export function SiteHeader({ locale, content }: { locale: Locale; content: Portf
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-6 md:px-10">
         <Link href={`/${locale}`} className="text-sm font-semibold tracking-[0.16em] text-foreground/95 uppercase">
-          Felipe Ricardo
+          F.Ricardo
         </Link>
         <nav className="flex items-center gap-2">
           <Link href={`/${otherLocale}`} className="px-3 py-2 text-sm text-muted-foreground transition hover:text-foreground">
