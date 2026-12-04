@@ -154,6 +154,7 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
     socialLinks: {
       github: "https://github.com/FelipeRicardo5",
       linkedin: "https://www.linkedin.com/in/felipe-ricardo-developer",
+      x: "https://x.com/felipericardo55",
       email: "felipe1ricardo158@gmail.com",
     },
     resumeUrl: "/resumeFelipeRicardo.pdf",
@@ -307,6 +308,7 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
     socialLinks: {
       github: "https://github.com/FelipeRicardo5",
       linkedin: "https://www.linkedin.com/in/felipe-ricardo-developer",
+      x: "https://x.com/felipericardo55",
       email: "felipe1ricardo158@gmail.com",
     },
     resumeUrl: "/resumeFelipeRicardo.pdf",

@@ -120,6 +120,7 @@ export type PortfolioContent = {
   socialLinks: {
     github: string;
     linkedin: string;
+    x: string;
     email: string;
   };
   resumeUrl: string;
