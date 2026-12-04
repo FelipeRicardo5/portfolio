@@ -85,6 +85,8 @@ export type PortfolioContent = {
     title: string;
     description: string;
     readMoreLabel: string;
+    viewOnLinkedInLabel: string;
+    backToArticlesLabel: string;
     viewAllLabel: string;
     items: Post[];
   };

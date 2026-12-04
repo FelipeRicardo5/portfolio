@@ -1,5 +1,7 @@
 ﻿@import "tailwindcss";
 
+@plugin "@tailwindcss/typography";
+
 :root {
   --background: #0a0a0a;
   --foreground: #ffffff;
@@ -60,4 +62,43 @@ body {
 ::selection {
   background: color-mix(in srgb, var(--accent) 45%, transparent);
   color: #fff;
+}
+
+/* Article body (typography plugin) mapped to the site theme variables */
+.prose {
+  --tw-prose-body: var(--muted);
+  --tw-prose-lead: var(--foreground);
+  --tw-prose-headings: var(--foreground);
+  --tw-prose-bold: var(--foreground);
+  --tw-prose-counters: var(--muted);
+  --tw-prose-bullets: var(--muted);
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--muted);
+  --tw-prose-quote-borders: var(--accent-blue);
+  --tw-prose-captions: var(--muted);
+  --tw-prose-code: var(--foreground);
+  --tw-prose-pre-code: var(--foreground);
+  --tw-prose-pre-bg: var(--card);
+  --tw-prose-th-borders: var(--border);
+  --tw-prose-td-borders: var(--border);
+  --tw-prose-links: var(--accent-blue);
+}
+
+.prose :where(a):not(:where([class~="not-prose"], [class~="not-prose"] *)):hover {
+  color: color-mix(in srgb, var(--accent-blue) 80%, var(--foreground));
+}
+
+.prose :where(a):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose :not(pre) > code {
+  background: color-mix(in srgb, var(--muted) 15%, transparent);
+  padding: 0.1em 0.35em;
+  border-radius: 0.35em;
+}
+
+.prose pre {
+  border: 1px solid var(--border);
 }

@@ -1,5 +1,6 @@
-import { Newspaper } from "lucide-react";
+import { ExternalLink, Newspaper } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import type { Locale, PortfolioContent, Post } from "@/types/portfolio";
 
 const RULE_ACCENTS = ["bg-accent-blue", "bg-accent-green", "bg-accent-cyan"];
@@ -38,14 +39,22 @@ export function PostCard({
       <p className="mt-3 font-mono text-[11.5px] text-muted-foreground">{formattedDate}</p>
 
       <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-5 font-mono text-[11.5px]">
-        <a
-          href={post.url}
-          target="_blank"
-          rel="noreferrer"
+        <Link
+          href={`/${locale}/posts/${post.id}`}
           className="inline-flex items-center gap-1.5 text-accent-green transition hover:text-accent-cyan"
         >
           <Newspaper className="h-3.5 w-3.5" />
           {labels.readMoreLabel}
+        </Link>
+
+        <a
+          href={post.url}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1.5 text-muted-foreground transition hover:text-foreground"
+        >
+          <ExternalLink className="h-3.5 w-3.5" />
+          {labels.viewOnLinkedInLabel}
         </a>
       </div>
     </div>

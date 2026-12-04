@@ -111,7 +111,9 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
     posts: {
       title: "Articles",
       description: "Writing published on LinkedIn about engineering, architecture, and product decisions.",
-      readMoreLabel: "Read on LinkedIn",
+      readMoreLabel: "Read article",
+      viewOnLinkedInLabel: "View on LinkedIn",
+      backToArticlesLabel: "Back to articles",
       viewAllLabel: "View all articles",
       items: postsEn as Post[],
     },
@@ -262,7 +264,9 @@ export const portfolioContent: Record<"en" | "pt-br", PortfolioContent> = {
     posts: {
       title: "Artigos",
       description: "Textos publicados no LinkedIn sobre engenharia, arquitetura e decisões de produto.",
-      readMoreLabel: "Ler no LinkedIn",
+      readMoreLabel: "Ler artigo",
+      viewOnLinkedInLabel: "Ver no LinkedIn",
+      backToArticlesLabel: "Voltar aos artigos",
       viewAllLabel: "Ver todos os artigos",
       items: postsPtBr as Post[],
     },
